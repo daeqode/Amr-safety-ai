@@ -3,7 +3,7 @@ import json
 from context_parser import ContextParser
 
 
-SYSTEM_PROMPT = """You are an AI safety controller for an AMR/AGV logistics robot system (similar to BEM Robotics ACS).
+SYSTEM_PROMPT = """You are an AI safety controller for an AMR/AGV logistics robot system.
 
 Your job is to analyze obstacle detection data from the robot's camera and provide:
 1. A risk assessment

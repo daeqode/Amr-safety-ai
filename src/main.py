@@ -15,7 +15,7 @@ from context_parser import ContextParser
 from llm_client import LLMClient
 from rag_pipeline import RAGPipeline
 
-app = FastAPI(title="BEM Robotics Vision ACS", version="1.0.0")
+app = FastAPI(title="AMR Safety AI", version="1.0.0")
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 # 컴포넌트 초기화
